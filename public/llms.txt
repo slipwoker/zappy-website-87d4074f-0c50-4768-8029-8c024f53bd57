@@ -1,0 +1,83 @@
+# שמעון דדי - עורך דין — Generative Engine Optimization Map
+
+> A law firm website for attorney Shimon Dadi, based in Nes Ziona, Israel. The firm specializes in financial distress and insolvency law, enforcement and debt collection, national insurance claims, and personal injury (car accident) cases. The practice focuses on helping individuals navigate complex legal and financial challenges, suggesting a client-oriented, trustworthy, and professional brand identity.
+
+---
+
+## Pages
+
+### בית
+https://-87d4074f.zappy5.app
+האם אתם מתמודדים עם חובות, הוצאה לפועל או תביעות ביטוח לאומי? משרד עורך הדין שמעון דדי בנס ציונה מציע ליווי מקצועי, אישי ואמין בכל שלב. פנו אלינו עוד היום.
+
+### תחומי עיסוק
+https://-87d4074f.zappy5.app/practice-areas
+מחדלות פירעון ועד תאונות דרכים — גלו את מלוא תחומי המומחיות של עורך דין שמעון דדי. ייצוג מנוסה בהוצאה לפועל, ביטוח לאומי ועוד. בדקו איך נוכל לעזור לכם.
+
+### אודות
+https://-87d4074f.zappy5.app/about
+הכירו את שמעון דדי — עורך דין עם ניסיון עשיר בדיני חדלות פירעון, הוצאה לפועל וביטוח לאומי. גישה אנושית, מקצועיות ללא פשרות ומחויבות אמיתית לכל לקוח. גלו את הסיפור שלנו.
+
+### צור קשר
+https://-87d4074f.zappy5.app/contact
+אל תתמודדו לבד עם הוצאה לפועל, חובות או תביעות ביטוח לאומי. צרו קשר עם משרד עורך הדין שמעון דדי בנס ציונה עוד היום לייעוץ ראשוני ומקצועי. אנחנו כאן בשבילכם.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-87d4074f.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-87d4074f.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-87d4074f.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-87d4074f.zappy5.app/contact
+- Endpoint: https://-87d4074f.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text, required)
+  - `email` (email, required)
+  - `phone` (tel, required)
+  - `message` (textarea, required)
+  - `privacy_consent` (checkbox, required)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About שמעון דדי - עורך דין
+A law firm website for attorney Shimon Dadi, based in Nes Ziona, Israel. The firm specializes in financial distress and insolvency law, enforcement and debt collection, national insurance claims, and personal injury (car accident) cases. The practice focuses on helping individuals navigate complex legal and financial challenges, suggesting a client-oriented, trustworthy, and professional brand identity.
+
+## Services/Products
+- חדלות פירעון
+- הוצאה לפועל
+- ביטוח לאומי
+- נזקי פח
+
+## Target Audience
+- לקוחות פרטיים
+- חייבים ונושים
+
+## Industry
+משפטים / שירותים משפטיים
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-87d4074f.zappy5.app/sitemap.xml
+- Robots: https://-87d4074f.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-87d4074f.zappy5.app/llms-full.txt
