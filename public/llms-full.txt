@@ -2,13 +2,13 @@
 
 A law firm website for attorney Shimon Dadi, based in Nes Ziona, Israel. The firm specializes in financial distress and insolvency law, enforcement and debt collection, national insurance claims, and personal injury (car accident) cases. The practice focuses on helping individuals navigate complex legal and financial challenges, suggesting a client-oriented, trustworthy, and professional brand identity.
 
-Source: https://-87d4074f.zappy5.app
+Source: https://example.com
 
 ---
 
 ## הוצאה לפועל — שמעון דדי - עורך דין
 
-URL: https://-87d4074f.zappy5.app
+URL: https://example.com
 Description: האם אתם מתמודדים עם חובות, הוצאה לפועל או תביעות ביטוח לאומי? משרד עורך הדין שמעון דדי בנס ציונה מציע ליווי מקצועי, אישי ואמין בכל שלב. פנו אלינו עוד היום.
 
 הוצאה לפועל — שמעון דדי - עורך דין
@@ -416,7 +416,7 @@ Description: האם אתם מתמודדים עם חובות, הוצאה לפוע
 
 ## פתרונות משפטיים לכל מצב קשה — שמעון דדי - עורך דין
 
-URL: https://-87d4074f.zappy5.app/practice-areas
+URL: https://example.com/practice-areas
 Description: מחדלות פירעון ועד תאונות דרכים — גלו את מלוא תחומי המומחיות של עורך דין שמעון דדי. ייצוג מנוסה בהוצאה לפועל, ביטוח לאומי ועוד. בדקו איך נוכל לעזור לכם.
 
 פתרונות משפטיים לכל מצב קשה — שמעון דדי - עורך דין
@@ -971,7 +971,7 @@ Description: מחדלות פירעון ועד תאונות דרכים — גלו
 
 ## עורך דין שנלחם לצדכם בכל כוחו — שמעון דדי - עורך דין
 
-URL: https://-87d4074f.zappy5.app/about
+URL: https://example.com/about
 Description: הכירו את שמעון דדי — עורך דין עם ניסיון עשיר בדיני חדלות פירעון, הוצאה לפועל וביטוח לאומי. גישה אנושית, מקצועיות ללא פשרות ומחויבות אמיתית לכל לקוח. גלו את הסיפור שלנו.
 
 עורך דין שנלחם לצדכם בכל כוחו — שמעון דדי - עורך דין
@@ -1415,7 +1415,7 @@ Description: הכירו את שמעון דדי — עורך דין עם ניסי
 
 ## צעד אחד קטן יכול לשנות הכול — שמעון דדי - עורך דין
 
-URL: https://-87d4074f.zappy5.app/contact
+URL: https://example.com/contact
 Description: אל תתמודדו לבד עם הוצאה לפועל, חובות או תביעות ביטוח לאומי. צרו קשר עם משרד עורך הדין שמעון דדי בנס ציונה עוד היום לייעוץ ראשוני ומקצועי. אנחנו כאן בשבילכם.
 
 צעד אחד קטן יכול לשנות הכול — שמעון דדי - עורך דין
@@ -1895,7 +1895,7 @@ Description: אל תתמודדו לבד עם הוצאה לפועל, חובות �
 
 ## מדיניות פרטיות
 
-URL: https://-87d4074f.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -2161,7 +2161,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-87d4074f.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2436,7 +2436,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-87d4074f.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
